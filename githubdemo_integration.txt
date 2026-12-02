@@ -5,3 +5,5 @@ Expected Result: Login Successful
 
 Adding a new line after the 1st commit
 bugs fixed
+
+adding chorn pattern
